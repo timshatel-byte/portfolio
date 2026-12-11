@@ -1,71 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | Suraj Singh</title>
+  <meta name="description" content="Get in touch with Suraj Singh about web development and data opportunities, or see his projects on GitHub.">
+  <meta property="og:title" content="Contact | Suraj Singh">
+  <meta property="og:description" content="Get in touch with Suraj Singh about web development and data opportunities, or see his projects on GitHub.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://timshatel-byte.github.io/portfolio/contact.html">
+  <link rel="canonical" href="https://timshatel-byte.github.io/portfolio/contact.html">
+  <meta name="theme-color" content="#f5f7fa">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-<header>
-  <h1>Contact Me</h1>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
-
-<main>
-
-  <!-- CONTACT INTRO -->
-  <section>
-    <h2>Get in Touch</h2>
-    <p>
-      If you’d like to work together, have a question, or want to discuss opportunities,
-      feel free to reach out.
-    </p>
-  </section>
-
-  <!-- CONTACT FORM -->
-  <section>
-    <h2>Send a Message</h2>
-
-    <form onsubmit="handleSubmit(event)">
-      <label>First Name</label><br>
-      <input type="text" required><br><br>
-
-      <label>Last Name</label><br>
-      <input type="text" required><br><br>
-
-      <label>Email</label><br>
-      <input type="email" required><br><br>
-
-      <label>Message</label><br>
-      <textarea rows="4" required></textarea><br><br>
-
-      <button type="submit">Send Message</button>
-    </form>
-  </section>
-
-  <!-- DIRECT CONTACT -->
-  <section>
-    <h2>Direct Contact</h2>
-    <p>Email: <strong>timshatel@gmail.com</strong></p>
-
-    <p>
-      <a href="https://github.com/timshatel-byte" target="_blank">GitHub</a> |
-      <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
-    </p>
-  </section>
-
-</main>
-
-<footer>
-  <p>© 2026 Suraj Singh</p>
-</footer>
-
-<script src="assets/js/script.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+<a href="index.html" class="brand"><span class="mark" aria-hidden="true">SS</span> Suraj Singh</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+</div></header>
+<main class="wrap" id="main" tabindex="-1"><section class="page-intro"><p class="eyebrow">CONTACT</p><h1>Let’s talk.</h1><p class="lede">I’m open to internships and entry-level roles in web development and data. I’d also like to hear about practical projects where I can help build or improve something.</p></section>
+<div class="contact-grid section"><section class="card"><p class="card-kicker">DIRECT CONTACT</p><h2>Find me online</h2><ul class="contact-links"><li><a href="mailto:timshatel@gmail.com">timshatel@gmail.com</a></li><li><a href="https://github.com/timshatel-byte">GitHub / timshatel-byte <span aria-hidden="true">↗</span></a></li></ul><button id="copy-email" class="button button-light" type="button">Copy email</button><p id="copy-status" class="status" role="status"></p></section>
+<section class="card"><p class="card-kicker">EMAIL DRAFT</p><h2>Write a message</h2><p id="draft-note">This opens a draft in your email app. Nothing is sent until you send it yourself.</p>
+<form id="contact-form" class="contact-form" aria-describedby="draft-note">
+<label for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required>
+<label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" maxlength="1000" required></textarea>
+<button class="button" type="submit">Open email draft</button><p id="draft-status" class="status" role="status"></p>
+</form><noscript><p>Email drafts require JavaScript. You can still use the direct email link.</p></noscript></section></div></main>
+<footer class="footer"><div class="wrap footer-inner"><span>© 2026 Suraj Singh</span><a href="https://github.com/timshatel-byte">GitHub <span aria-hidden="true">↗</span></a></div></footer>
+<script src="assets/js/script.js" defer></script>
 </body>
 </html>
